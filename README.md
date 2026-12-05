@@ -59,4 +59,5 @@ Python, pandas, scikit-learn, Plotly, Streamlit
 ## Author
  
 Haseeb (FalconH)
- 
+
+**Live App:** [Launch Interactive Streamlit App](https://country-socioeconomic-clustering-fnkculhabourpdxwvpyym3.streamlit.app/) 
